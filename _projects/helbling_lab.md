@@ -2,7 +2,7 @@
 layout: project
 title: Helbling Robotics Research Lab
 description: Gammabot brake development · Cornell Systems Engineering M.Eng.
-summary: Developing a lightweight brake for Gammabot, with the assembly and flexure demonstrated in a benchtop test.
+summary: Developing a lightweight brake for Gammabot, with the assembled robot now demonstrating brake deployment on the water.
 order: 2
 technologies: [Mechanical Design, Prototyping, Experimental Testing]
 image: /assets/images/helbling-gammabot-hardware.png
@@ -19,11 +19,21 @@ I’m developing a lightweight brake for **Gammabot**, a flapping-wing robot tha
 
 The challenge is balancing drag with weight: the brake needs to push against the water effectively while staying light enough for the robot. Longer term, better control of motion could help Gammabots pause and communicate through vibrations on the water surface.
 
+## Brake deployment on the water
+
+The assembled Gammabot is now operating on the water with its brake deploying. This demonstration brings the brake mechanism and robot assembly together beyond the earlier benchtop tests.
+
+<figure class="lab-video lab-video-water">
+  <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-water-brake-poster.jpg' | relative_url }}" aria-label="Assembled Gammabot operating on the water and deploying its brake">
+    <source src="{{ '/assets/videos/helbling-water-brake-deployment.mp4' | relative_url }}" type="video/mp4">
+    Your browser does not support embedded video. <a href="{{ '/assets/videos/helbling-water-brake-deployment.mp4' | relative_url }}">Watch Gammabot deploy its brake on the water.</a>
+  </video>
+  <figcaption>Assembled Gammabot operating on the water with the brake deploying, December 2026.</figcaption>
+</figure>
+
 ## Actuation and assembly
 
-The brake assembly and flexure are now working together in a benchtop test. The video below shows the mechanism moving before testing deployment in water.
-
-The next step is to evaluate whether the brake enters the water reliably and how deployment affects the robot’s motion.
+The earlier benchtop test below shows the brake assembly and flexure working together before integration into the on-water demonstration.
 
 <figure class="lab-video lab-video-portrait">
   <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-assembly-flexure-poster.jpg' | relative_url }}" aria-label="Benchtop test of the Gammabot brake assembly and flexure">
@@ -55,7 +65,7 @@ The next step is to evaluate whether the brake enters the water reliably and how
 
 Earlier trials used a low-friction magnetic guide rail and motion tracking to compare brake depths. Both the 2 mm and 5 mm configurations slowed the robot over a shorter distance than the no-brake baseline, as shown below.
 
-One useful lesson came from deployment: an early pin-release approach disturbed the robot’s motion, and the brake sometimes struggled to break through surface tension. To isolate the braking effect, we ran these trials with the brake already lowered. The next experiments will test the complete deployment sequence.
+One useful lesson came from deployment: an early pin-release approach disturbed the robot’s motion, and the brake sometimes struggled to break through surface tension. To isolate the braking effect, we ran these trials with the brake already lowered. The on-water demonstration above now shows the assembled mechanism deploying; these earlier trials provide context for measuring its braking performance.
 
 <figure class="lab-results">
   <a href="{{ '/assets/images/helbling-brake-results.png' | relative_url }}"><img src="{{ '/assets/images/helbling-brake-results.png' | relative_url }}" alt="Normalized velocity versus distance: the 2 mm and 5 mm brake trials decay faster than the no-brake trials" loading="lazy" width="1932" height="1216"></a>
