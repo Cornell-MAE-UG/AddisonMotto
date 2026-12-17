@@ -2,72 +2,45 @@
 layout: project
 title: Helbling Robotics Research Lab
 description: Gammabot brake development · Cornell Systems Engineering M.Eng.
-summary: Developing a lightweight brake for Gammabot, with the assembled robot now demonstrating brake deployment on the water.
+summary: Designed and built a lightweight, actuated water brake for Gammabot, from mechanism design to on-water testing.
 order: 2
-technologies: [Mechanical Design, Prototyping, Experimental Testing]
-image: /assets/images/helbling-gammabot-hardware.png
+technologies: [Mechanical Design, Carbon Fiber Fabrication, Experimental Testing]
+image: /assets/images/helbling-completed-assembly.jpg
 ---
 
-<figure class="lab-hero">
-  <img src="{{ '/assets/images/helbling-gammabot-hardware.png' | relative_url }}" alt="Assembled Gammabot with electronics, wing mechanisms, and lightweight supporting frame" width="1162" height="1152" fetchpriority="high">
-  <figcaption>Gammabot, the flapping-wing robot at the center of this project.</figcaption>
+<figure class="lab-hero lab-hero-final">
+  <img src="{{ '/assets/images/helbling-completed-assembly.jpg' | relative_url }}" alt="Completed Gammabot brake assembly with carbon-fiber chassis, voice-coil actuator, and brake plate" width="1600" height="1200" fetchpriority="high">
+  <figcaption>Completed brake assembly with the actuator and linkage integrated into Gammabot’s frame.</figcaption>
 </figure>
 
 ## A brake for Gammabot
 
-I’m developing a lightweight brake for **Gammabot**, a flapping-wing robot that moves along the water surface. Its wings drive it forward, but slowing down and holding position require another way to control its motion. My project brings together brake design, prototyping, and experiments to understand how a small mechanism can change the robot’s behavior on the water.
+Gammabot travels along the water surface using flapping wings, but cannot generate reverse thrust to stop. For my M.Eng. project with Lucca Correia, I helped develop a lightweight brake that rotates into the water to increase drag.
 
-The challenge is balancing drag with weight: the brake needs to push against the water effectively while staying light enough for the robot. Longer term, better control of motion could help Gammabots pause and communicate through vibrations on the water surface.
+Our final assembly combines a **voice-coil actuator, carbon-fiber brake plate, and Kapton flexure linkage**. Reversing the actuator current deploys or retracts the brake. The linkage converts roughly 2 mm of actuator travel into a 90° plate rotation, allowing the brake to clear the water when raised.
 
-## Brake deployment on the water
+## Braking on the water
 
-The assembled Gammabot is now operating on the water with its brake deploying. This demonstration brings the brake mechanism and robot assembly together beyond the earlier benchtop tests.
+The high-speed camera footage below shows the braking test on the water. It captures the robot’s motion along the guide rail as the brake engages.
 
-<figure class="lab-video lab-video-water">
-  <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-water-brake-poster.jpg' | relative_url }}" aria-label="Assembled Gammabot operating on the water and deploying its brake">
-    <source src="{{ '/assets/videos/helbling-water-brake-deployment.mp4' | relative_url }}" type="video/mp4">
-    Your browser does not support embedded video. <a href="{{ '/assets/videos/helbling-water-brake-deployment.mp4' | relative_url }}">Watch Gammabot deploy its brake on the water.</a>
+<figure class="lab-video lab-video-final">
+  <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-final-water-braking-poster.jpg' | relative_url }}" aria-label="High-speed camera footage of Gammabot braking in water">
+    <source src="{{ '/assets/videos/helbling-final-water-braking.mp4' | relative_url }}" type="video/mp4">
+    Your browser does not support embedded video. <a href="{{ '/assets/videos/helbling-final-water-braking.mp4' | relative_url }}">Watch the braking test.</a>
   </video>
-  <figcaption>Assembled Gammabot operating on the water with the brake deploying, December 2026.</figcaption>
+  <figcaption>High-speed camera footage of the water-braking test, December 2026. <a href="{{ '/assets/videos/helbling-final-water-braking.mp4' | relative_url }}">Open video</a>.</figcaption>
 </figure>
 
-## Actuation and assembly
+## Design and results
 
-The earlier benchtop test below shows the brake assembly and flexure working together before integration into the on-water demonstration.
+We fabricated the carbon-fiber frame and brake components, wound the actuator coil, and calibrated the linkage during assembly. The main challenges were keeping the coil from binding and overcoming surface tension as the brake lifted out of the water.
 
-<figure class="lab-video lab-video-portrait">
-  <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-assembly-flexure-poster.jpg' | relative_url }}" aria-label="Benchtop test of the Gammabot brake assembly and flexure">
-    <source src="{{ '/assets/videos/helbling-assembly-flexure.mp4' | relative_url }}" type="video/mp4">
-    Your browser does not support embedded video. <a href="{{ '/assets/videos/helbling-assembly-flexure.mp4' | relative_url }}">Watch the assembly and flexure test.</a>
-  </video>
-  <figcaption>Benchtop test of the brake assembly and flexure, November 2026.</figcaption>
-</figure>
+Earlier guide-rail tests at 2 mm and 5 mm immersion depths reduced the **estimated stopping distance to about one-third of the no-brake baseline**. Those trials started with the brake already submerged; they establish the braking concept rather than a measured stopping-distance result for the final actuated assembly.
 
 <details class="lab-previous-test">
-  <summary>Earlier actuator-only test</summary>
-<figure class="lab-video">
-  <video controls playsinline preload="metadata" poster="{{ '/assets/images/helbling-actuator-poster.jpg' | relative_url }}" aria-label="Gammabot actuator motion demonstration">
-    <source src="{{ '/assets/videos/helbling-actuator.mp4' | relative_url }}" type="video/mp4">
-    Your browser does not support embedded video. <a href="{{ '/assets/videos/helbling-actuator.mp4' | relative_url }}">Watch the actuator demonstration.</a>
-  </video>
-  <figcaption>Actuator motion before full-system assembly.</figcaption>
-</figure>
-</details>
-
-<div class="lab-gallery">
-  <figure>
-    <a href="{{ '/assets/images/helbling-brake-assembly-cad.png' | relative_url }}"><img src="{{ '/assets/images/helbling-brake-assembly-cad.png' | relative_url }}" alt="CAD view of the brake mechanism within Gammabot’s frame" loading="lazy" width="1314" height="1022"></a>
-    <figcaption>CAD of the brake integrated into the lightweight frame.</figcaption>
+  <summary>View preliminary braking results</summary>
+  <figure class="lab-results">
+    <a href="{{ '/assets/images/helbling-brake-results.png' | relative_url }}"><img src="{{ '/assets/images/helbling-brake-results.png' | relative_url }}" alt="Preliminary normalized velocity versus distance for 2 mm, 5 mm, and no-brake trials" loading="lazy" width="1932" height="1216"></a>
+    <figcaption>Preliminary tests with the brake already submerged.</figcaption>
   </figure>
-</div>
-
-## Braking tests
-
-Earlier trials used a low-friction magnetic guide rail and motion tracking to compare brake depths. Both the 2 mm and 5 mm configurations slowed the robot over a shorter distance than the no-brake baseline, as shown below.
-
-One useful lesson came from deployment: an early pin-release approach disturbed the robot’s motion, and the brake sometimes struggled to break through surface tension. To isolate the braking effect, we ran these trials with the brake already lowered. The on-water demonstration above now shows the assembled mechanism deploying; these earlier trials provide context for measuring its braking performance.
-
-<figure class="lab-results">
-  <a href="{{ '/assets/images/helbling-brake-results.png' | relative_url }}"><img src="{{ '/assets/images/helbling-brake-results.png' | relative_url }}" alt="Normalized velocity versus distance: the 2 mm and 5 mm brake trials decay faster than the no-brake trials" loading="lazy" width="1932" height="1216"></a>
-  <figcaption>Normalized velocity over distance for brake and no-brake trials. Select the plot to enlarge.</figcaption>
-</figure>
+</details>
