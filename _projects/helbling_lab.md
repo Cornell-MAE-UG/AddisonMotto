@@ -1,21 +1,27 @@
 ---
 layout: project
 title: Helbling Robotics Research Lab
-description: Gammabot brake development · Cornell Systems Engineering M.Eng.
-summary: Designed and built a lightweight, actuated water brake for Gammabot, from mechanism design to on-water testing.
+description: Brake development for the Gammabot · Cornell Systems Engineering M.Eng.
+summary: Designed and built a lightweight, actuated water brake for the Gammabot, from mechanism design to on-water testing.
 order: 2
 technologies: [Mechanical Design, Carbon Fiber Fabrication, Experimental Testing]
 image: /assets/images/helbling-completed-assembly.jpg
 ---
 
-<figure class="lab-hero lab-hero-final">
-  <img src="{{ '/assets/images/helbling-completed-assembly.jpg' | relative_url }}" alt="Completed Gammabot brake assembly with carbon-fiber chassis, voice-coil actuator, and brake plate" width="1600" height="1200" fetchpriority="high">
-  <figcaption>Completed brake assembly with the actuator and linkage integrated into Gammabot’s frame.</figcaption>
+<div class="lab-hero-pair">
+<figure class="lab-hero">
+  <img src="{{ '/assets/images/helbling-gammabot-hardware.png' | relative_url }}" alt="The Gammabot with electronics, wing mechanisms, and lightweight supporting frame" width="1162" height="1152" loading="lazy">
+  <figcaption>The Gammabot’s electronics and chassis before integration of the final brake assembly.</figcaption>
 </figure>
+<figure class="lab-hero lab-hero-final">
+  <img src="{{ '/assets/images/helbling-completed-assembly.jpg' | relative_url }}" alt="Completed brake assembly for the Gammabot with carbon-fiber chassis, voice-coil actuator, and brake plate" width="1600" height="1200" fetchpriority="high">
+  <figcaption>Completed brake assembly with the actuator and linkage integrated into the Gammabot’s frame.</figcaption>
+</figure>
+</div>
 
-## A brake for Gammabot
+## A brake for the Gammabot
 
-Gammabot travels along the water surface using flapping wings, but cannot generate reverse thrust to stop. For my M.Eng. project with Lucca Correia, I helped develop a lightweight brake that rotates into the water to increase drag.
+The Gammabot travels along the water surface using flapping wings, but cannot generate reverse thrust to stop. For my M.Eng. project with Lucca Correia, I helped develop a lightweight brake that rotates into the water to increase drag.
 
 Our final assembly combines a **voice-coil actuator, carbon-fiber brake plate, and Kapton flexure linkage**. Reversing the actuator current deploys or retracts the brake. The linkage converts roughly 2 mm of actuator travel into a 90° plate rotation, allowing the brake to clear the water when raised.
 
@@ -24,7 +30,7 @@ Our final assembly combines a **voice-coil actuator, carbon-fiber brake plate, a
 The high-speed camera footage below shows the braking test on the water. It captures the robot’s motion along the guide rail as the brake engages.
 
 <figure class="lab-video lab-video-final">
-  <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-final-water-braking-poster.jpg' | relative_url }}" aria-label="High-speed camera footage of Gammabot braking in water">
+  <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-final-water-braking-poster.jpg' | relative_url }}" aria-label="High-speed camera footage of the Gammabot braking in water">
     <source src="{{ '/assets/videos/helbling-final-water-braking.mp4' | relative_url }}" type="video/mp4">
     Your browser does not support embedded video. <a href="{{ '/assets/videos/helbling-final-water-braking.mp4' | relative_url }}">Watch the braking test.</a>
   </video>
@@ -33,26 +39,23 @@ The high-speed camera footage below shows the braking test on the water. It capt
 
 ## Mechanism design
 
-The challenge was generating enough braking force without adding too much weight. We chose a carbon-fiber plate that rotates into the water, using water drag to slow the robot. Better control of motion could also help Gammabots pause while communicating through wing-generated surface ripples.
+The challenge was generating enough braking force without adding too much weight. We chose a carbon-fiber plate that rotates into the water, using water drag to slow the robot. Better control of motion could also help the Gammabot pause while communicating through wing-generated surface ripples.
 
 <div class="lab-gallery">
   <figure>
-    <a href="{{ '/assets/images/helbling-brake-assembly-cad.png' | relative_url }}"><img src="{{ '/assets/images/helbling-brake-assembly-cad.png' | relative_url }}" alt="CAD view of the brake mechanism within Gammabot’s frame" loading="lazy" width="1314" height="1022"></a>
+    <a href="{{ '/assets/images/helbling-brake-assembly-cad.png' | relative_url }}"><img src="{{ '/assets/images/helbling-brake-assembly-cad.png' | relative_url }}" alt="CAD view of the brake mechanism within the Gammabot’s frame" loading="lazy" width="1314" height="1022"></a>
     <figcaption>CAD of the brake integrated into the lightweight frame.</figcaption>
   </figure>
 </div>
 
-<figure class="lab-hero">
-  <img src="{{ '/assets/images/helbling-gammabot-hardware.png' | relative_url }}" alt="Assembled Gammabot with electronics, wing mechanisms, and lightweight supporting frame" width="1162" height="1152" loading="lazy">
-  <figcaption>Gammabot’s electronics and chassis before integration of the final brake assembly.</figcaption>
-</figure>
+
 
 ## Coil fabrication and testing
 
 We wound fine copper wire around a lightweight spool and tested its travel inside the magnet housing. Early coils bound where the winding was too thick. A later coil, with approximately 190 turns, moved freely and drove the brake linkage.
 
 <figure class="lab-video">
-  <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-actuator-poster.jpg' | relative_url }}" aria-label="Gammabot actuator motion demonstration">
+  <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-actuator-poster.jpg' | relative_url }}" aria-label="Actuator motion demonstration for the Gammabot">
     <source src="{{ '/assets/videos/helbling-actuator.mp4' | relative_url }}" type="video/mp4">
     Your browser does not support embedded video. <a href="{{ '/assets/videos/helbling-actuator.mp4' | relative_url }}">Watch the actuator demonstration.</a>
   </video>
@@ -76,11 +79,11 @@ The benchtop test shows the actuator and Kapton flexure working together. We cal
 This earlier view shows the assembled mechanism deploying on the water, complementing the overhead high-speed footage above.
 
 <figure class="lab-video lab-video-water">
-  <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-water-brake-poster.jpg' | relative_url }}" aria-label="Assembled Gammabot operating on the water and deploying its brake">
+  <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-water-brake-poster.jpg' | relative_url }}" aria-label="The Gammabot operating on the water and deploying its brake">
     <source src="{{ '/assets/videos/helbling-water-brake-deployment.mp4' | relative_url }}" type="video/mp4">
-    Your browser does not support embedded video. <a href="{{ '/assets/videos/helbling-water-brake-deployment.mp4' | relative_url }}">Watch Gammabot deploy its brake on the water.</a>
+    Your browser does not support embedded video. <a href="{{ '/assets/videos/helbling-water-brake-deployment.mp4' | relative_url }}">Watch the Gammabot deploy its brake on the water.</a>
   </video>
-  <figcaption>Assembled Gammabot operating on the water with the brake deploying, December 2026.</figcaption>
+  <figcaption>The Gammabot operating on the water with the brake deploying, December 2026.</figcaption>
 </figure>
 
 ## Preliminary braking results
