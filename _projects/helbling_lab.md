@@ -8,22 +8,24 @@ technologies: [Mechanical Design, Carbon Fiber Fabrication, Experimental Testing
 image: /assets/images/helbling-completed-assembly.jpg
 ---
 
+The [Helbling Robotics Lab at Cornell](https://helbling-lab.ece.cornell.edu/) develops insect-scale robots designed to operate autonomously in real-world environments.
+
 <div class="lab-hero-pair">
 <figure class="lab-hero">
   <img src="{{ '/assets/images/helbling-gammabot-hardware.png' | relative_url }}" alt="The Gammabot with electronics, wing mechanisms, and lightweight supporting frame" width="1162" height="1152" loading="lazy">
-  <figcaption>The Gammabot’s electronics and chassis before integration of the final brake assembly.</figcaption>
+  <figcaption>The Gammabot weighs less than 1 gram, shown here with its wings, electronics, and chassis.</figcaption>
 </figure>
 <figure class="lab-hero lab-hero-final">
   <img src="{{ '/assets/images/helbling-completed-assembly.jpg' | relative_url }}" alt="Completed brake assembly for the Gammabot with carbon-fiber chassis, voice-coil actuator, and brake plate" width="1600" height="1200" fetchpriority="high">
-  <figcaption>Completed brake assembly with the actuator and linkage integrated into the Gammabot’s frame.</figcaption>
+  <figcaption>Completed brake assembly for the Gammabot, an insect-scale robot weighing less than 1 gram.</figcaption>
 </figure>
 </div>
 
 ## A brake for the Gammabot
 
-The Gammabot travels along the water surface using flapping wings, but cannot generate reverse thrust to stop. For my M.Eng. project with Lucca Correia, I helped develop a lightweight brake that rotates into the water to increase drag.
+The Gammabot travels along the water surface using flapping wings, but cannot generate reverse thrust to stop. For my M.Eng. project, I helped develop a lightweight brake that rotates into the water to increase drag.
 
-Our final assembly combines a **voice-coil actuator, carbon-fiber brake plate, and Kapton flexure linkage**. Reversing the actuator current deploys or retracts the brake. The linkage converts roughly 2 mm of actuator travel into a 90° plate rotation, allowing the brake to clear the water when raised.
+Our final assembly combines a **voice-coil actuator, carbon-fiber brake plate, and Kapton flexure linkage**. The entire braking mechanism weighed **250 milligrams (0.25 g)**. Reversing the actuator current deploys or retracts the brake. The linkage converts roughly 2 mm of actuator travel into a 90° plate rotation, allowing the brake to clear the water when raised.
 
 ## Braking on the water
 
