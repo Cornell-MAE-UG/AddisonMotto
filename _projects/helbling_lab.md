@@ -39,17 +39,9 @@ We tracked the Gammabot at **1,000 frames per second** across four braking trial
   <figcaption>High-speed camera footage of the water-braking test, December 2026. <a href="{{ '/assets/videos/helbling-final-water-braking.mp4' | relative_url }}">Open video</a>.</figcaption>
 </figure>
 
-## Measured braking performance
-
-- **About 10 ms to deploy:** the image-based 90% deployment threshold was reached in 9.99 ± 0.65 ms.
-- **Half speed in 32 ms:** from the first visible brake motion, the Gammabot reached half its entry speed after an average of 8.33 mm of travel.
-- **75% speed reduction in 8.92 mm:** measured from peak speed, this took an average of 52.4 ms despite continued blower thrust.
-
-These are initial results from four trials. With forward thrust removed, the fitted drag model predicts **17.4 mm to reach 5% of peak speed**, within the 60 mm target. This is a prediction, not a measured stop, and excludes travel during deployment.
-
 ## Mechanism design
 
-The challenge was generating enough braking force without adding too much weight. We chose a carbon-fiber plate that rotates into the water, using water drag to slow the robot. Better control of motion could also help the Gammabot pause while communicating through wing-generated surface ripples.
+We chose a carbon-fiber plate to generate water drag with little added mass, and a voice-coil actuator for reversible motion within the available stroke and current limits. A carbon-fiber pivot rod supports the plate while the Kapton strip transmits motion. Better control could also help the Gammabot pause while communicating through wing-generated surface ripples.
 
 <div class="lab-gallery">
   <figure>
@@ -58,9 +50,9 @@ The challenge was generating enough braking force without adding too much weight
   </figure>
 </div>
 
+## Fabrication and coil testing
 
-
-## Coil fabrication and testing
+We laser-cut the frame and structural parts from a six-ply, 0.337 mm carbon-fiber laminate made in the lab. Carbon-fiber reinforcement kept the actuator’s magnet plates from bowing into the coil gap.
 
 We wound fine copper wire around a lightweight spool and tested its travel inside the magnet housing. Early coils bound where the winding was too thick. A later coil, with approximately 190 turns, moved freely and drove the brake linkage.
 
@@ -74,7 +66,7 @@ We wound fine copper wire around a lightweight spool and tested its travel insid
 
 ## Assembly and flexure test
 
-The benchtop test shows the actuator and Kapton flexure working together. We calibrated the linkage with the brake fully deployed so the available actuator stroke could lift the plate clear of the water.
+The benchtop test shows the actuator and Kapton flexure working together. We calibrated the linkage with the brake fully deployed so the available actuator stroke could lift the plate clear of the water. Testing also showed water clinging to the rising plate, a surface-tension effect the initial lift-force model underestimated.
 
 <figure class="lab-video lab-video-portrait">
   <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-assembly-flexure-poster.jpg' | relative_url }}" aria-label="Benchtop test of the Gammabot brake assembly and flexure">
@@ -96,13 +88,22 @@ This earlier view shows the assembled mechanism deploying on the water, compleme
   <figcaption>The Gammabot operating on the water with the brake deploying, December 2026.</figcaption>
 </figure>
 
-## Preliminary braking results
+## Results
 
-We fabricated the carbon-fiber frame and brake components, wound the actuator coil, and calibrated the linkage during assembly. The main challenges were keeping the coil from binding and overcoming surface tension as the brake lifted out of the water.
+We analyzed four trials, detecting deployment from the brake’s changing dark-pixel footprint and fitting drag while accounting for blower thrust and passive resistance.
 
-Earlier guide-rail tests at 2 mm and 5 mm immersion depths reduced the **estimated stopping distance to about one-third of the no-brake baseline**. Those trials started with the brake already submerged because an early pin-release approach disturbed the robot’s motion and did not consistently overcome surface tension. They establish the braking concept rather than a measured stopping-distance result for the final actuated assembly.
+- **Deployment:** the image-based 90% threshold was reached in **9.99 ± 0.65 ms** (mean ± sample standard deviation).
+- **Half entry speed:** reached after an average of **32.0 ms and 8.33 mm**, measured from the first visible brake motion.
+- **75% reduction from peak speed:** reached after an average of **52.4 ms and 8.92 mm**, measured from the subsequent speed peak.
 
-  <figure class="lab-results">
-    <a href="{{ '/assets/images/helbling-brake-results.png' | relative_url }}"><img src="{{ '/assets/images/helbling-brake-results.png' | relative_url }}" alt="Preliminary normalized velocity versus distance for 2 mm, 5 mm, and no-brake trials" loading="lazy" width="1932" height="1216"></a>
-    <figcaption>Preliminary tests with the brake already submerged.</figcaption>
-  </figure>
+<figure class="lab-results">
+  <a href="{{ '/assets/images/helbling-deployment-repeatability.png' | relative_url }}" aria-label="Enlarge the deployment repeatability graph"><img src="{{ '/assets/images/helbling-deployment-repeatability.png' | relative_url }}" alt="Four trials reached the 90 percent pixel-count drop threshold in 9.38 to 10.57 milliseconds, averaging 9.99 milliseconds" loading="lazy" width="1428" height="420"></a>
+  <figcaption>Deployment repeatability: the changing pixel count measures the brake’s rotation. Select either graph to enlarge.</figcaption>
+</figure>
+
+<figure class="lab-results">
+  <a href="{{ '/assets/images/helbling-braking-speed-distance.png' | relative_url }}" aria-label="Enlarge the speed versus distance graph"><img src="{{ '/assets/images/helbling-braking-speed-distance.png' | relative_url }}" alt="Speed versus distance from deployment for four trials, showing rapid slowing followed by continued motion above the 5 percent target while the blower remained on" loading="lazy" width="1428" height="378"></a>
+  <figcaption>Measured speed versus distance from deployment. Continued blower thrust kept all four trials above the 5% stopping target.</figcaption>
+</figure>
+
+With forward thrust removed, the fitted drag model predicts **17.4 mm to reach 5% of peak speed**, within the **60 mm target**. This is a prediction, not a measured stop, and excludes distance traveled during deployment. More trials and tests without blower thrust are needed to validate it.
