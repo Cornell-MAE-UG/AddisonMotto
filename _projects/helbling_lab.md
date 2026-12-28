@@ -29,7 +29,7 @@ Our final assembly combines a **voice-coil actuator, carbon-fiber brake plate, a
 
 ## Braking on the water
 
-The high-speed camera footage below shows the braking test on the water. It captures the robot’s motion along the guide rail as the brake engages.
+We tracked the Gammabot at **1,000 frames per second** across four braking trials. A blower accelerated the robot between guide channels, and an Arduino-controlled driver deployed the brake. The blower remained on throughout braking.
 
 <figure class="lab-video lab-video-final">
   <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-final-water-braking-poster.jpg' | relative_url }}" aria-label="High-speed camera footage of the Gammabot braking in water">
@@ -39,14 +39,22 @@ The high-speed camera footage below shows the braking test on the water. It capt
   <figcaption>High-speed camera footage of the water-braking test, December 2026. <a href="{{ '/assets/videos/helbling-final-water-braking.mp4' | relative_url }}">Open video</a>.</figcaption>
 </figure>
 
+## Measured braking performance
+
+- **About 10 ms to deploy:** the image-based 90% deployment threshold was reached in 9.99 ± 0.65 ms.
+- **Half speed in 32 ms:** from the first visible brake motion, the Gammabot reached half its entry speed after an average of 8.33 mm of travel.
+- **75% speed reduction in 8.92 mm:** measured from peak speed, this took an average of 52.4 ms despite continued blower thrust.
+
+These are initial results from four trials. With forward thrust removed, the fitted drag model predicts **17.4 mm to reach 5% of peak speed**, within the 60 mm target. This is a prediction, not a measured stop, and excludes travel during deployment.
+
 ## Mechanism design
 
 The challenge was generating enough braking force without adding too much weight. We chose a carbon-fiber plate that rotates into the water, using water drag to slow the robot. Better control of motion could also help the Gammabot pause while communicating through wing-generated surface ripples.
 
 <div class="lab-gallery">
   <figure>
-    <a href="{{ '/assets/images/helbling-brake-assembly-cad.png' | relative_url }}"><img src="{{ '/assets/images/helbling-brake-assembly-cad.png' | relative_url }}" alt="CAD view of the brake mechanism within the Gammabot’s frame" loading="lazy" width="1314" height="1022"></a>
-    <figcaption>CAD of the brake integrated into the lightweight frame.</figcaption>
+    <a href="{{ '/assets/images/helbling-final-assembly-cad.png' | relative_url }}"><img src="{{ '/assets/images/helbling-final-assembly-cad.png' | relative_url }}" alt="CAD view of the brake mechanism within the Gammabot’s frame" loading="lazy" width="1890" height="960"></a>
+    <figcaption>Final CAD assembly of the Gammabot with the voice-coil actuator, Kapton linkage, and pivoting carbon-fiber brake plate.</figcaption>
   </figure>
 </div>
 
