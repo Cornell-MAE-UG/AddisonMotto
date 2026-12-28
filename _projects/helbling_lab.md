@@ -96,14 +96,10 @@ We analyzed four trials, detecting deployment from the brake’s changing dark-p
 - **Half entry speed:** reached after an average of **32.0 ms and 8.33 mm**, measured from the first visible brake motion.
 - **75% reduction from peak speed:** reached after an average of **52.4 ms and 8.92 mm**, measured from the subsequent speed peak.
 
-<figure class="lab-results">
-  <a href="{{ '/assets/images/helbling-deployment-repeatability.png' | relative_url }}" aria-label="Enlarge the deployment repeatability graph"><img src="{{ '/assets/images/helbling-deployment-repeatability.png' | relative_url }}" alt="Four trials reached the 90 percent pixel-count drop threshold in 9.38 to 10.57 milliseconds, averaging 9.99 milliseconds" loading="lazy" width="1428" height="420"></a>
-  <figcaption>Deployment repeatability: the changing pixel count measures the brake’s rotation. Select either graph to enlarge.</figcaption>
-</figure>
 
 <figure class="lab-results">
   <a href="{{ '/assets/images/helbling-braking-speed-distance.png' | relative_url }}" aria-label="Enlarge the speed versus distance graph"><img src="{{ '/assets/images/helbling-braking-speed-distance.png' | relative_url }}" alt="Speed versus distance from deployment for four trials, showing rapid slowing followed by continued motion above the 5 percent target while the blower remained on" loading="lazy" width="1428" height="378"></a>
-  <figcaption>Measured speed versus distance from deployment. Continued blower thrust kept all four trials above the 5% stopping target.</figcaption>
+  <figcaption>Measured speed versus distance from deployment. Continued blower thrust kept all four trials above the 5% stopping target. Select the graph to enlarge.</figcaption>
 </figure>
 
 With forward thrust removed, the fitted drag model predicts **17.4 mm to reach 5% of peak speed**, within the **60 mm target**. This is a prediction, not a measured stop, and excludes distance traveled during deployment. More trials and tests without blower thrust are needed to validate it.
