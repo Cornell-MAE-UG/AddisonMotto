@@ -25,11 +25,11 @@ The [Helbling Robotics Lab at Cornell](https://helbling-lab.ece.cornell.edu/) de
 
 The Gammabot travels along the water surface using flapping wings, but cannot generate reverse thrust to stop. For my M.Eng. project, I helped develop a lightweight brake that rotates into the water to increase drag.
 
-Our final assembly combines a **voice-coil actuator, carbon-fiber brake plate, and Kapton flexure linkage**. The entire braking mechanism weighed **250 milligrams (0.25 g)**. Reversing the actuator current deploys or retracts the brake. The linkage converts roughly 2 mm of actuator travel into a 90° plate rotation, allowing the brake to clear the water when raised.
+Our final assembly combines a voice-coil actuator, carbon-fiber brake plate, and Kapton flexure linkage. The entire braking mechanism weighed 250 milligrams (0.25 g). Reversing the actuator current deploys or retracts the brake. The linkage converts roughly 2 mm of actuator travel into a 90° plate rotation, allowing the brake to clear the water when raised.
 
 ## Braking on the water
 
-We tracked the Gammabot at **1,000 frames per second** across four braking trials. A blower accelerated the robot between guide channels, and an Arduino-controlled driver deployed the brake. The blower remained on throughout braking.
+We tracked the Gammabot at 1,000 frames per second across four braking trials. A blower accelerated the robot between guide channels, and an Arduino-controlled driver deployed the brake. The blower remained on throughout braking.
 
 <figure class="lab-video lab-video-final">
   <video controls muted playsinline preload="metadata" poster="{{ '/assets/images/helbling-final-water-braking-poster.jpg' | relative_url }}" aria-label="High-speed camera footage of the Gammabot braking in water">
@@ -92,9 +92,9 @@ This earlier view shows the assembled mechanism deploying on the water, compleme
 
 We analyzed four trials, detecting deployment from the brake’s changing dark-pixel footprint and fitting drag while accounting for blower thrust and passive resistance.
 
-- **Deployment:** the image-based 90% threshold was reached in **9.99 ± 0.65 ms** (mean ± sample standard deviation).
-- **Half entry speed:** reached after an average of **32.0 ms and 8.33 mm**, measured from the first visible brake motion.
-- **75% reduction from peak speed:** reached after an average of **52.4 ms and 8.92 mm**, measured from the subsequent speed peak.
+- Deployment: the image-based 90% threshold was reached in 9.99 ± 0.65 ms (mean ± sample standard deviation).
+- Half entry speed: reached after an average of 32.0 ms and 8.33 mm, measured from the first visible brake motion.
+- 75% reduction from peak speed: reached after an average of 52.4 ms and 8.92 mm, measured from the subsequent speed peak.
 
 
 <figure class="lab-results">
@@ -102,4 +102,4 @@ We analyzed four trials, detecting deployment from the brake’s changing dark-p
   <figcaption>Measured speed versus distance from deployment. Continued blower thrust kept all four trials above the 5% stopping target. Select the graph to enlarge.</figcaption>
 </figure>
 
-With forward thrust removed, the fitted drag model predicts **17.4 mm to reach 5% of peak speed**, within the **60 mm target**. This is a prediction, not a measured stop, and excludes distance traveled during deployment. More trials and tests without blower thrust are needed to validate it.
+With forward thrust removed, the fitted drag model predicts 17.4 mm to reach 5% of peak speed, within the 60 mm target. This is a prediction, not a measured stop, and excludes distance traveled during deployment. More trials and tests without blower thrust are needed to validate it.
